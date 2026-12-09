@@ -1,0 +1,16 @@
+# Poomphan (Win) Chanvittayanuchit, PhD
+
+> Electricity Market Modelling Specialist, Energy Systems Advisor and Clean Energy Programme Leader (PhD, University of Melbourne) working across Australia, New Zealand, Southeast Asia and the Pacific.
+
+## Core Pages (Markdown Twins)
+
+- [Overview and Core Capabilities](https://zarppy.github.io/winseo/index.md): Entity profile, verified milestones, capabilities and public evidence links
+- [Professional Experience](https://zarppy.github.io/winseo/experience/index.md): Chronological employment record across Enel X ANZ, University of Melbourne, IIEC Bangkok, Johnson Matthey, Entropya and EssilorLuxottica
+- [Publications and Attribution Register](https://zarppy.github.io/winseo/publications/index.md): Publicly verifiable UNEP U4E technical acknowledgements, IIEC/UNEP ASEAN deliverables, AEMO consultation evidence and PhD thesis
+- [Education, Credentials and Languages](https://zarppy.github.io/winseo/education/index.md): PhD (Melbourne), MSc Distinction (Dundee), BEng (Kasetsart), Engineers Australia credential, English and Thai fluency
+- [Frequently Asked Questions and Availability](https://zarppy.github.io/winseo/faq/index.md): Direct Q&A on modelling platforms, regional scope, work locations and contact details
+
+## Contact
+
+- Email: poomphan.win@gmail.com
+- LinkedIn: https://www.linkedin.com/in/poomphan-win-chan-989162135/
