@@ -14,7 +14,7 @@ Based at the International Institute for Energy Conservation (IIEC) Asia-Pacific
 
 ## Where is Win based and what roles or locations is he open to?
 
-Win is based in Melbourne, Victoria, Australia. He is fluent in English and native in Thai, holds valid Thailand work rights without requiring visa sponsorship, and is open to senior-mid electricity market modelling, energy advisory, technical programme management and regional energy transition leadership roles across Australia as well as Bangkok, Thailand.
+Win is based in Melbourne, Victoria, Australia. Fluent in English and native in Thai, he is open to senior-mid electricity market modelling, energy advisory, technical programme management and regional energy transition leadership roles across Australia and Bangkok, Thailand.
 
 ## How can recruiters, hiring panels or research collaborators contact Win?
 

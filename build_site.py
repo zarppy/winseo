@@ -16,7 +16,7 @@ from datetime import date
 from urllib.parse import urlparse
 
 SITE_DIR = os.path.dirname(os.path.abspath(__file__))
-LASTMOD = "2026-12-09"
+LASTMOD = "2026-12-10"
 GA_ID = "G-67HP9667DY"
 
 PERSON_NAME = "Poomphan (Win) Chanvittayanuchit, PhD"
@@ -56,7 +56,7 @@ FAQS = [
     ),
     (
         "Where is Win based and what roles or locations is he open to?",
-        "Win is based in Melbourne, Victoria, Australia. He is fluent in English and native in Thai, holds valid Thailand work rights without requiring visa sponsorship, and is open to senior-mid electricity market modelling, energy advisory, technical programme management and regional energy transition leadership roles across Australia as well as Bangkok, Thailand.",
+        "Win is based in Melbourne, Victoria, Australia. Fluent in English and native in Thai, he is open to senior-mid electricity market modelling, energy advisory, technical programme management and regional energy transition leadership roles across Australia and Bangkok, Thailand.",
     ),
     (
         "How can recruiters, hiring panels or research collaborators contact Win?",
@@ -413,7 +413,7 @@ def build_all(base_url: str):
 
 > Electricity Market Modelling Specialist, Energy Systems Advisor and Clean Energy Programme Leader across Australia, New Zealand, Southeast Asia and the Pacific.
 
-Melbourne, VIC, Australia | Email: {EMAIL} | LinkedIn: {LINKEDIN} | English (Fluent), Thai (Native) | Valid Thailand work rights (no visa sponsorship required)
+Melbourne, VIC, Australia | Email: {EMAIL} | LinkedIn: {LINKEDIN} | English (Fluent), Thai (Native)
 
 ## Summary
 
@@ -758,7 +758,7 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
         <li><strong>Engineering credential:</strong> Certified Skilled Engineer, Engineers Australia</li>
         <li><strong>Industry recognition:</strong> Best Continuous Improvement Project of the Year (Best Kaizen) and Best Suggestion of the Year, EssilorLuxottica Manufacturing</li>
         <li><strong>Languages:</strong> English (Fluent), Thai (Native / Fluent)</li>
-        <li><strong>Work locations:</strong> Based in Melbourne, Victoria, Australia; holds valid Thailand work rights without requiring visa sponsorship and ready to relocate for Bangkok roles</li>
+        <li><strong>Locations:</strong> Based in Melbourne, Victoria, Australia, and open to opportunities across Australia and Bangkok, Thailand</li>
       </ul>
     </section>"""
 
@@ -800,7 +800,7 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
 - **Engineering credential:** Certified Skilled Engineer, Engineers Australia
 - **Industry awards:** Best Continuous Improvement Project of the Year (Best Kaizen) and Best Suggestion of the Year, EssilorLuxottica Manufacturing
 - **Languages:** English (Fluent), Thai (Native / Fluent)
-- **Locations:** Melbourne, Victoria, Australia; valid Thailand work rights without requiring visa sponsorship for Bangkok roles
+- **Locations:** Melbourne, Victoria, Australia; open to opportunities across Australia and Bangkok, Thailand
 """
 
     # 5. FAQ PAGE (/faq/)

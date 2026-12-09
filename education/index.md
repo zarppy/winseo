@@ -11,4 +11,4 @@
 - **Engineering credential:** Certified Skilled Engineer, Engineers Australia
 - **Industry awards:** Best Continuous Improvement Project of the Year (Best Kaizen) and Best Suggestion of the Year, EssilorLuxottica Manufacturing
 - **Languages:** English (Fluent), Thai (Native / Fluent)
-- **Locations:** Melbourne, Victoria, Australia; valid Thailand work rights without requiring visa sponsorship for Bangkok roles
+- **Locations:** Melbourne, Victoria, Australia; open to opportunities across Australia and Bangkok, Thailand
