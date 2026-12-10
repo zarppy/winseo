@@ -2,7 +2,7 @@
 
 > Electricity Market Modelling Specialist, Energy Systems Advisor and Clean Energy Programme Leader across Australia, New Zealand, Southeast Asia and the Pacific.
 
-Melbourne, VIC, Australia | Email: poomphan.win@gmail.com | LinkedIn: https://www.linkedin.com/in/poomphan-win-chan-989162135/ | English (Fluent), Thai (Native)
+Melbourne, VIC, Australia | Email: poomphan.win@gmail.com | LinkedIn: https://www.linkedin.com/in/poomphan-win-chan-989162135/ | ORCID: https://orcid.org/0000-0002-5302-4722 | English (Fluent), Thai (Native)
 
 ## Summary
 

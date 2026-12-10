@@ -23,6 +23,10 @@ PERSON_NAME = "Poomphan (Win) Chanvittayanuchit, PhD"
 SHORT_NAME = "Win Chanvittayanuchit, PhD"
 EMAIL = "poomphan.win@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/poomphan-win-chan-989162135/"
+ORCID_ID = "0000-0002-5302-4722"
+ORCID_URL = "https://orcid.org/0000-0002-5302-4722"
+UNIMELB_SGEAS = "https://sgeas.unimelb.edu.au/research/renewable-energy/people"
+UNIMELB_MCF = "https://www.unimelb.edu.au/climate/collaboration/mcf-academy"
 GSITE_LEGACY = "https://sites.google.com/view/poomphan-win-chanvittayanuchit"
 
 URLS = {
@@ -86,8 +90,17 @@ def person_schema(base_url: str) -> dict:
         "url": f"{base_url}/",
         "image": f"{base_url}/assets/img/uncc-bangkok-unep-delegate-panel.jpg",
         "email": f"mailto:{EMAIL}",
+        "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "ORCID",
+            "value": ORCID_ID,
+            "url": ORCID_URL,
+        },
         "sameAs": [
             LINKEDIN,
+            ORCID_URL,
+            UNIMELB_SGEAS,
+            UNIMELB_MCF,
             URLS["e01"],
             URLS["e03"],
             URLS["aemo_wdr"],
@@ -250,6 +263,7 @@ def render_page(
       <div class="footer-links">
         <a href="mailto:{EMAIL}">{EMAIL}</a>
         <a href="{LINKEDIN}" rel="me noopener noreferrer" target="_blank">LinkedIn</a>
+        <a href="{ORCID_URL}" rel="me noopener noreferrer" target="_blank">ORCID</a>
         <a href="{rel_root}llms.txt">llms.txt</a>
         <a href="{html.escape(md_twin_href)}">Markdown twin</a>
       </div>
@@ -413,7 +427,7 @@ def build_all(base_url: str):
 
 > Electricity Market Modelling Specialist, Energy Systems Advisor and Clean Energy Programme Leader across Australia, New Zealand, Southeast Asia and the Pacific.
 
-Melbourne, VIC, Australia | Email: {EMAIL} | LinkedIn: {LINKEDIN} | English (Fluent), Thai (Native)
+Melbourne, VIC, Australia | Email: {EMAIL} | LinkedIn: {LINKEDIN} | ORCID: {ORCID_URL} | English (Fluent), Thai (Native)
 
 ## Summary
 
@@ -671,6 +685,26 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
           </div>
         </li>
       </ul>
+    </section>
+
+    <section aria-labelledby="profiles-heading">
+      <h2 id="profiles-heading">Academic and institutional profiles</h2>
+      <ul class="evidence-list">
+        <li>
+          <span class="ev-tag">ORCID</span>
+          <div class="ev-body">
+            <a href="{ORCID_URL}" rel="me noopener noreferrer" target="_blank">ORCID: {ORCID_ID}</a>
+            <p>Persistent researcher identifier linking academic outputs and affiliations.</p>
+          </div>
+        </li>
+        <li>
+          <span class="ev-tag">University of Melbourne</span>
+          <div class="ev-body">
+            <a href="{UNIMELB_SGEAS}" rel="noopener noreferrer" target="_blank">Renewable Energy Research Group (School of Geography, Earth and Atmospheric Sciences)</a> and <a href="{UNIMELB_MCF}" rel="noopener noreferrer" target="_blank">Melbourne Climate Futures (MCF) Academy</a>
+            <p>University of Melbourne institutional research profiles.</p>
+          </div>
+        </li>
+      </ul>
     </section>"""
 
     pub_html = render_page(
@@ -715,6 +749,12 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
 
 - [AEMO WDR Baseline Methodology Consultation — Enel X Proposals]({URLS['aemo_wdr']}): Led analysts in a large-scale Wholesale Demand Response Mechanism baseline methodology study producing quantitative evidence that informed Wholesale Demand Response reform.
 - **Quantifying the Impact of Demand Response in the Australian National Electricity Market (PhD Thesis, University of Melbourne, 2023):** Investigated demand response and DER integration in Australian electricity market dispatch modelling, examining system reliability, wholesale prices and affordability under high renewable penetration.
+
+## Academic and Institutional Profiles
+
+- [ORCID: {ORCID_ID}]({ORCID_URL})
+- [University of Melbourne — Renewable Energy Research Group (SGEAS)]({UNIMELB_SGEAS})
+- [Melbourne Climate Futures (MCF) Academy]({UNIMELB_MCF})
 """
 
     # 4. EDUCATION PAGE (/education/)
@@ -882,6 +922,9 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
 
 - Email: {EMAIL}
 - LinkedIn: {LINKEDIN}
+- ORCID: {ORCID_URL}
+- University of Melbourne (SGEAS): {UNIMELB_SGEAS}
+- Melbourne Climate Futures Academy: {UNIMELB_MCF}
 """
     with open(os.path.join(SITE_DIR, "llms.txt"), "w", encoding="utf-8") as f:
         f.write(llms_txt)
