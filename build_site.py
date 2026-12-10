@@ -17,6 +17,8 @@ from urllib.parse import urlparse
 
 SITE_DIR = os.path.dirname(os.path.abspath(__file__))
 LASTMOD = "2026-12-10"
+DATE_CREATED_ISO = "2026-12-09T09:00:00+11:00"
+LASTMOD_ISO = "2026-12-10T18:55:00+11:00"
 GA_ID = "G-67HP9667DY"
 
 PERSON_NAME = "Poomphan (Win) Chanvittayanuchit, PhD"
@@ -73,9 +75,11 @@ def json_ld_script(obj) -> str:
     return '<script type="application/ld+json">\n' + json.dumps(obj, indent=2, ensure_ascii=False) + "\n</script>"
 
 
-def person_schema(base_url: str) -> dict:
-    return {
-        "@context": "https://schema.org",
+def person_schema(base_url: str, *, include_context: bool = True) -> dict:
+    obj = {}
+    if include_context:
+        obj["@context"] = "https://schema.org"
+    obj.update({
         "@type": "Person",
         "@id": f"{base_url}/#person",
         "name": "Poomphan (Win) Chanvittayanuchit",
@@ -149,6 +153,16 @@ def person_schema(base_url: str) -> dict:
                 "recognizedBy": {"@type": "Organization", "name": "Engineers Australia"},
             },
         ],
+    })
+    return obj
+
+
+def person_ref(base_url: str) -> dict:
+    return {
+        "@type": "Person",
+        "@id": f"{base_url}/#person",
+        "name": "Poomphan (Win) Chanvittayanuchit",
+        "url": f"{base_url}/",
     }
 
 
@@ -403,7 +417,6 @@ def build_all(base_url: str):
             "programme leader across Australia, ASEAN and the Pacific."
         ),
         schemas=[
-            person_schema(base_url),
             {
                 "@context": "https://schema.org",
                 "@type": "WebSite",
@@ -414,8 +427,11 @@ def build_all(base_url: str):
             {
                 "@context": "https://schema.org",
                 "@type": "ProfilePage",
-                "dateModified": LASTMOD,
-                "mainEntity": {"@id": f"{base_url}/#person"},
+                "name": PERSON_NAME,
+                "url": f"{base_url}/",
+                "dateCreated": DATE_CREATED_ISO,
+                "dateModified": LASTMOD_ISO,
+                "mainEntity": person_schema(base_url, include_context=False),
             },
             faq_schema(),
         ],
@@ -559,11 +575,12 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
         schemas=[
             {
                 "@context": "https://schema.org",
-                "@type": "ProfilePage",
+                "@type": "WebPage",
                 "name": "Professional Experience | Poomphan (Win) Chanvittayanuchit, PhD",
                 "url": f"{base_url}/experience/",
-                "dateModified": LASTMOD,
-                "mainEntity": {"@id": f"{base_url}/#person"},
+                "dateCreated": DATE_CREATED_ISO,
+                "dateModified": LASTMOD_ISO,
+                "about": person_ref(base_url),
             },
             breadcrumb_schema(base_url, "Experience", "/experience/"),
         ],
@@ -723,8 +740,9 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
                 "@type": "CollectionPage",
                 "name": "Publications, Policy Evidence and Research | Poomphan (Win) Chanvittayanuchit, PhD",
                 "url": f"{base_url}/publications/",
-                "dateModified": LASTMOD,
-                "about": {"@id": f"{base_url}/#person"},
+                "dateCreated": DATE_CREATED_ISO,
+                "dateModified": LASTMOD_ISO,
+                "about": person_ref(base_url),
             },
             breadcrumb_schema(base_url, "Publications", "/publications/"),
         ],
@@ -818,8 +836,9 @@ Engineering-trained energy specialist with a PhD in Climate and Energy and more 
                 "@type": "WebPage",
                 "name": "Education and Credentials | Poomphan (Win) Chanvittayanuchit, PhD",
                 "url": f"{base_url}/education/",
-                "dateModified": LASTMOD,
-                "about": {"@id": f"{base_url}/#person"},
+                "dateCreated": DATE_CREATED_ISO,
+                "dateModified": LASTMOD_ISO,
+                "about": person_ref(base_url),
             },
             breadcrumb_schema(base_url, "Education", "/education/"),
         ],
